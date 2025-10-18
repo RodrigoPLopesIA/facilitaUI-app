@@ -1,6 +1,6 @@
 import { supabase } from '@/lib/supabase';
 import React, { createContext, useContext, useEffect, useState } from 'react';
-import { Subject, Task, TaskWithSubject } from '../types/Database';
+import { Subject, Task, TaskWithSubject } from '../types/database';
 import { useAuth } from './AuthContext';
 
 interface DataContextType {

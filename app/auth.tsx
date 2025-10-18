@@ -36,6 +36,7 @@ export default function AuthScreen() {
         Alert.alert('Sucesso', 'Conta criada com sucesso!');
       } else {
         await signIn(email.trim(), password);
+        console.log("error: asdasd")
       }
     } catch (error: any) {
       Alert.alert(
